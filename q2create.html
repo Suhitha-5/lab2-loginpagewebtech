@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Create Account</title>
+  <link rel="stylesheet" href="q2sty.css" />
+</head>
+<body>
+
+  <div class="container">
+    <div class="header">Create Account</div>
+
+    <form id="f" onsubmit="create(event)">
+      <div class="row">
+        <div class="col">
+          <label>First name *</label>
+          <input type="text" id="fn" placeholder="enter your first name" required>
+        </div>
+        <div class="col">
+          <label>Last name</label>
+          <input type="text" placeholder="enter your last name">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <label>Email*</label>
+          <input type="email" placeholder="enter your email" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <label>Password *</label>
+          <input type="password" id="p1" placeholder="enter your password" required>
+        </div>
+        <div class="col">
+          <label>Confirm Password *</label>
+          <input type="password" id="p2" placeholder="enter your password again" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <label>Gender:</label>
+          <span class="opt"><input type="radio" name="g" required> Male</span>
+          <span class="opt"><input type="radio" name="g"> Female</span>
+        </div>
+        <div class="col">
+          <label>Hobbies</label>
+          <span class="opt"><input type="checkbox"> Music</span>
+          <span class="opt"><input type="checkbox"> Sports</span>
+          <span class="opt"><input type="checkbox"> Travel</span>
+          <span class="opt"><input type="checkbox"> Movies</span>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <label>Source of Income</label>
+          <select>
+            <option>Employed</option>
+            <option>Self-employed</option>
+            <option>Student</option>
+            <option>Unemployed</option>
+          </select>
+        </div>
+        <div class="col">
+          <label>Income</label>
+          <div class="range">
+            <input type="range" min="20" max="200" value="20"
+              oninput="document.getElementById('v').innerText = this.value + 'K'">
+            <span id="v">20K</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <label>Upload Profile Picture</label>
+          <input type="file" class="file" accept="image/*">
+        </div>
+        <div class="col">
+          <label>Age</label>
+          <input type="number" value="18" min="1" max="100">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <label>Bio</label>
+          <textarea rows="4"></textarea>
+        </div>
+      </div>
+    </form>
+
+    <div class="footer">
+      <button type="submit" form="f">Create</button>
+    </div>
+  </div>
+
+  <script>
+    function create(e) {
+      e.preventDefault();
+      let p1 = document.getElementById("p1").value;
+      let p2 = document.getElementById("p2").value;
+      if (p1 != p2) {
+        alert("Passwords do not match");
+        return;
+      }
+      let n = document.getElementById("fn").value;
+      alert("Account created for " + n + "!");
+      document.getElementById("f").reset();
+      document.getElementById("v").innerText = "20K";
+    }
+  </script>
+
+</body>
+</html>

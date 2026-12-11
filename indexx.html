@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f5f5f5;
+    }
+
+    .frame {
+      padding: 10px;
+      background: linear-gradient(200deg, #c13cf0, #4fc3e6);
+    }
+
+    .box {
+      width: 360px;
+      background: white;
+      padding: 45px 40px 30px;
+      border-radius: 6px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 35px;
+    }
+
+    label {
+      font-size: 12px;
+    }
+
+    .input {
+      border-bottom: 1px solid #ccc;
+      padding: 8px 0;
+      margin-bottom: 25px;
+    }
+
+    .input i {
+      color: #999;
+      margin-right: 8px;
+    }
+
+    .input input {
+      border: none;
+      outline: none;
+      font-size: 13px;
+      width: 85%;
+    }
+
+    .forgot {
+      text-align: right;
+      font-size: 12px;
+      margin-top: -15px;
+      margin-bottom: 25px;
+    }
+
+    .forgot a {
+      color: #555;
+      text-decoration: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 25px;
+      color: white;
+      font-size: 12px;
+      cursor: pointer;
+      background: linear-gradient(to right, #6dd5ed, #e040fb);
+    }
+
+    .text {
+      text-align: center;
+      font-size: 12px;
+      color: #555;
+      margin-top: 35px;
+    }
+
+    .social {
+      text-align: center;
+      margin-top: 12px;
+    }
+
+    .social a {
+      display: inline-block;
+      width: 40px;
+      height: 40px;
+      line-height: 40px;
+      border-radius: 50%;
+      color: white;
+      margin: 0 3px;
+    }
+
+    .fb { background: #3b5998; }
+    .tw { background: #1da1f2; }
+    .gp { background: #ea4335; }
+
+    .signup {
+      display: block;
+      text-align: center;
+      font-size: 13px;
+      color: #333;
+      text-decoration: none;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="frame">
+  <form class="box" onsubmit="login(event)">
+    <h2>Login</h2>
+
+    <label>Username</label>
+    <div class="input">
+      <i class="fa fa-user-o"></i>
+      <input type="text" id="user" placeholder="Type your username" required>
+    </div>
+
+    <label>Password</label>
+    <div class="input">
+      <i class="fa fa-lock"></i>
+      <input type="password" id="pass" placeholder="Type your password" required>
+    </div>
+
+    <div class="forgot"><a href="#" onclick="alert('Password reset link sent to your email')">Forgot password?</a></div>
+
+    <button type="submit">LOGIN</button>
+
+    <p class="text">Or Sign Up Using</p>
+    <div class="social">
+      <a href="https://www.facebook.com" target="_blank" class="fb"><i class="fa fa-facebook"></i></a>
+      <a href="https://twitter.com" target="_blank" class="tw"><i class="fa fa-twitter"></i></a>
+      <a href="https://www.google.com" target="_blank" class="gp"><i class="fa fa-google"></i></a>
+    </div>
+
+    <p class="text" style="margin-top: 130px;">Or Sign Up Using</p>
+    <a href="#" class="signup" onclick="alert('Sign up page coming soon')">SIGN UP</a>
+  </form>
+  </div>
+
+  <script>
+    function login(e) {
+      e.preventDefault();
+      let u = document.getElementById("user").value;
+      alert("Welcome " + u + "! Login successful");
+    }
+  </script>
+
+</body>
+</html>

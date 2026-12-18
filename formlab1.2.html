@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Information Form</title>
+</head>
+<body>
+
+  <h1>Student Information Form</h1>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Student Details</legend>
+
+      <!-- Name (Text Box) -->
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="student_name" placeholder="Enter your full name" required>
+      <br><br>
+
+      <!-- Email (Email Input) -->
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="student_email" placeholder="example@email.com" required>
+      <br><br>
+
+      <!-- Age (Number Input) -->
+      <label for="age">Age:</label><br>
+      <input type="number" id="age" name="student_age" min="5" max="100" placeholder="Enter your age" required>
+      <br><br>
+
+      <!-- Gender (Radio Buttons) -->
+      <label>Gender:</label><br>
+      <input type="radio" id="male" name="gender" value="Male" required>
+      <label for="male">Male</label>
+
+      <input type="radio" id="female" name="gender" value="Female">
+      <label for="female">Female</label>
+
+      <input type="radio" id="others" name="gender" value="Others">
+      <label for="others">Others</label>
+      <br><br>
+
+      <!-- Favourite Subject (Dropdown with 3 options) -->
+      <label for="subject">Favourite Subject:</label><br>
+      <select id="subject" name="favourite_subject" required>
+        <option value="">-- Select a Subject --</option>
+        <option value="Computer Science">Computer Science</option>
+        <option value="Mathematics">Mathematics</option>
+        <option value="Physics">Physics</option>
+      </select>
+      <br><br>
+
+      <!-- Submit and Reset Buttons -->
+      <input type="submit" value="Submit">
+      <input type="reset" value="Reset">
+
+    </fieldset>
+  </form>
+
+</body>
+</html>
